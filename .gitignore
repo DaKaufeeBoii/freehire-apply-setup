@@ -1,0 +1,14 @@
+# Runtime state & generated digests
+seen_jobs.json
+digests/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Secrets / local config
+.env
+.env.*
+*.pdf
